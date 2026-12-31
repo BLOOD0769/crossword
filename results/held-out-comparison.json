@@ -1,0 +1,64 @@
+{
+  "target": [
+    5,
+    6
+  ],
+  "persona_order": [
+    "sports_fan",
+    "entertainment_fan",
+    "current_affairs_fan"
+  ],
+  "per_date": [
+    {
+      "news_date": "2026-12-28",
+      "baseline": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "news_date": "2026-12-29",
+      "baseline": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "news_date": "2026-12-30",
+      "baseline": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "persona_plays": 9,
+      "in_target": 6,
+      "mean_distance_to_target_band": 0.333
+    },
+    "trained": {
+      "persona_plays": 9,
+      "in_target": 8,
+      "mean_distance_to_target_band": 0.111
+    }
+  }
+}

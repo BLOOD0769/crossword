@@ -1,0 +1,76 @@
+{
+  "news_date": "2026-12-23",
+  "sources": {
+    "0": {
+      "title": "Today News Headlines for School Assembly, December 23, 2026: India defeats Sri Lanka in first T20I by 5 wickets",
+      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-23-2026-11016340/",
+      "published_date": "2026-12-23"
+    },
+    "1": {
+      "title": "Full Coverage 2026-12-23 - Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/full-coverage/2026-12-23/",
+      "published_date": "2026-12-23"
+    },
+    "2": {
+      "title": "Sports Bulletin Dec 23: India Beat Sri Lanka By Five Wickets, Vaibhav Makes History, FC Goa Stun Mohun Bagan - myKhel",
+      "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html",
+      "published_date": "2026-12-23"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "2",
+      "headline": "A four-wicket spell gives India a winning start against Sri Lanka",
+      "body": "In Rajkot, Axar Patel took four wickets for 26 runs. Captain Shreyas Iyer chose to field in the opening T20 international."
+    },
+    {
+      "topic": "sports",
+      "source": "2",
+      "headline": "Goals from Chiki and Nemil put Goa ahead against Mohun Bagan",
+      "body": "The Gaurs won 2-1 in Margao. Dejan Dražić was the scorer who pulled a goal back after the break."
+    },
+    {
+      "topic": "sports",
+      "source": "2",
+      "headline": "Lazio wins the Italian Super Cup",
+      "body": "The Rome club was among the title winners highlighted in the sports bulletin."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "Aamir Khan's Sitaare Zameen Par gets a date in Japan",
+      "body": "The film is scheduled to reach Japanese cinemas on March 26, 2027."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "India's censor board requests six muted lines for the new Jumanji film",
+      "body": "Dwayne Johnson stars in Open World. The board passed the film with a U/A 16+ rating after requesting changes."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "A teaser for Silaa introduces its lead pair",
+      "body": "Harshvardhan Rane appears alongside Sadia Khateeb in the first look at the film."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "Police in Delhi plan thousands of security cameras for public parks",
+      "body": "The CCTV plan calls for 5,130 cameras. Parks across Delhi are the focus of the rollout."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "SpaceX launches a new version of its heavy-lift rocket",
+      "body": "The vehicle is called Starship. The December report described Version 3 as the most powerful rocket ever launched."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "A farmers' union wants the full text of the India-US trade deal",
+      "body": "The Bharatiya Kisan Union urged the Centre to release the agreement so the public could read the terms."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "news_date": "2026-12-28",
+  "sources": {
+    "0": {
+      "title": "Sports Bulletin Dec 28: India Complete Sri Lanka Sweep, Man United Beat Forest, João Pedro Hits Chelsea Hat-Trick - myKhel",
+      "url": "https://www.mykhel.com/news/sports-bulletin-dec-28-india-complete-sri-lanka-sweep-man-united-beat-forest-joao-pedro-hits-chelsea-463229.html",
+      "published_date": "2026-12-28"
+    },
+    "1": {
+      "title": "SRK vs Hollywood Box Office: King's ₹300 cr haul to clash with Jumanji 3 in year-end race - Entertainment News | The Financial Express",
+      "url": "https://www.financialexpress.com/life/entertainment-shah-rukh-khan-vs-hollywood-box-office-kings-rs-300-cr-haul-to-clash-with-jumanji-3-in-year-end-race-4420744/",
+      "published_date": "2026-12-28"
+    },
+    "2": {
+      "title": "UPSC Headlines of the Day for 28 December, 2026 - Download PDF",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/28-12-2026/91735/",
+      "published_date": "2026-12-28"
+    },
+    "3": {
+      "title": "‘Unshakable’: Siddharth Anand lauds Shah Rukh Khan as King storms past Rs 165 crore amid ‘paid negativity’ claims",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/unshakable-siddharth-anand-lauds-shah-rukh-khan-as-king-storms-past-rs-165-crore-amid-paid-negativity-claims/articleshow/137099832.cms",
+      "published_date": "2026-12-28"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "India sweeps Sri Lanka with a 17-run win in Pune",
+      "body": "The third match ended a 3-0 series. Fifteen-year-old Vaibhav hit 66 off 25 balls as India posted 259."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "United beats Nottingham Forest to climb out of the relegation zone",
+      "body": "Manchester United won 2-0 at Old Trafford. Defender Noussair Mazraoui cleared an effort off the line to protect the clean sheet."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "João Pedro hits a hat-trick on his return to the Chelsea lineup",
+      "body": "Chelsea beat Coventry 3-1 in the league. Pedro came off after an injury scare."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Carlsen shares the lead at the World Rapid Chess Championship",
+      "body": "The bulletin reported a six-way tie at the top of the standings. The rapid event was part of the world championship in Istanbul."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "King passes 300 crore rupees worldwide",
+      "body": "Shah Rukh Khan's film faced holiday competition from the Avengers release. The film Jumanji was due to join the year-end Indian box-office race."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "Jumanji prepares to enter the Indian year-end box-office contest",
+      "body": "The upcoming Open World installment was set to open on the last day of December. Hollywood competition already included Dune and Doomsday."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "Director Siddharth Anand praises Shah Rukh Khan after the King's theatrical run starts",
+      "body": "The director reacted as the film passed 165 crore rupees in India. His comment described the star as unshakable."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "2",
+      "headline": "Tamil Nadu faces calls to cancel Pongal amid drought",
+      "body": "The call to cancel the festival came as Tamil Nadu dealt with very dry conditions."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "2",
+      "headline": "Ladakh hill councils face a dispute over nominated members",
+      "body": "Congress asked for lieutenant governor nominees to be withdrawn. The dispute concerns the membership of the local councils."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "2",
+      "headline": "An Assam study looks at villages living alongside hoolock gibbons",
+      "body": "The research looked at 25 villages in eastern Assam. It explored how communities coexist with the endangered primates."
+    }
+  ]
+}

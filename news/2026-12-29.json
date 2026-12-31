@@ -1,0 +1,81 @@
+{
+  "news_date": "2026-12-29",
+  "sources": {
+    "0": {
+      "title": "UPSC Headlines of the Day for 29 December, 2026 - Download PDF",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/29-12-2026/91811/",
+      "published_date": "2026-12-29"
+    },
+    "1": {
+      "title": "Is Shah Rukh Khan’s ‘King 2’ on the cards? Cinematographer breaks silence on Aryan Khan's cameo",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/is-shah-rukh-khans-king-2-on-the-cards-cinematographer-breaks-silence-on-aryan-khans-cameo/articleshow/137129696.cms",
+      "published_date": "2026-12-29"
+    },
+    "3": {
+      "title": "All India Box Office – 28 December: Monday collections stand at Rs. 43.35 crores; King leads with Rs. 14.80 crores :Bollywood Box Office - Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-28-december-monday-collections-stand-at-rs-43-35-crores-king-leads-with-rs-14-80-crores/",
+      "published_date": "2026-12-29"
+    },
+    "x0": {
+      "title": "Sports Bulletin Dec 29: Pranav Wins World Rapid Title, Ronaldo Honoured in Dubai, Steve Smith Retirement Rumours Gather Pace - myKhel",
+      "url": "https://www.mykhel.com/news/sports-bulletin-dec-29-pranav-wins-world-rapid-title-ronaldo-honoured-steve-smith-retirement-rumours-463303.html",
+      "published_date": "2026-12-29"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "x0",
+      "headline": "Pranav wins the world rapid chess title in Istanbul",
+      "body": "The champion became the second Indian after Viswanathan Anand to claim the open title. Pranav Venkatesh took the top spot in the rapid competition."
+    },
+    {
+      "topic": "sports",
+      "source": "x0",
+      "headline": "Ronaldo receives a 992-crystal trophy at the Globe Soccer Awards",
+      "body": "The organisers honoured Cristiano Ronaldo in Dubai. The number of crystals reflected his career goal tally."
+    },
+    {
+      "topic": "sports",
+      "source": "x0",
+      "headline": "Speculation grows about Steve Smith's Test future",
+      "body": "The Australian batter was discussed ahead of the next series against India. The question was whether Smith would continue playing Test cricket."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "A King cinematographer discusses Aryan Khan's cameo",
+      "body": "The short appearance prompted questions about a possible sequel. The film is led by Shah Rukh Khan."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "King led Monday's box office after the Christmas weekend",
+      "body": "The Hindi release earned 14.80 crore rupees in India that day. The nationwide market collected 43.35 crore rupees."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "A Tamil film earns more than eight crore rupees on a working day",
+      "body": "Irandu Vaanam was the surprise performer in Monday's Indian box-office report. It held up after the extended Christmas weekend."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "A tobacco board amendment is introduced in the Lok Sabha",
+      "body": "The bill concerns the statutory board responsible for the tobacco sector. The proposal appeared in the December 29 parliamentary coverage."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "A proposed Motor Vehicles bill sets out points for repeat offenders",
+      "body": "The point system would make it easier to track repeat traffic offences. It was one of the transport proposals covered that day."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "Odisha's chief minister welcomes talks on sharing river water",
+      "body": "Chief minister Mohan Majhi called the discussion productive. The states were addressing how water from the Mahanadi should be shared."
+    }
+  ]
+}

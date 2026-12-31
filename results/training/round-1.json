@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##SADIA##",
+    "####E####",
+    "#GOALS###",
+    "####H####",
+    "###FILM##",
+    "#####A#R#",
+    "#KISAN#O#",
+    "#####K#M#",
+    "#SITAARE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SADIA",
+      "clue": "Harshvardhan Rane appears alongside ____ Khateeb in the first look at the film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Full Coverage 2026-12-23 - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/full-coverage/2026-12-23/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "Parks across ____ are the focus of the rollout.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Today News Headlines for School Assembly, December 23, 2026: India defeats Sri Lanka in first T20I by 5 wickets",
+        "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-23-2026-11016340/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "GOALS",
+      "clue": "____ from Chiki and Nemil put Goa ahead against Mohun Bagan",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 23: India Beat Sri Lanka By Five Wickets, Vaibhav Makes History, FC Goa Stun Mohun Bagan - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "FILM",
+      "clue": "The board passed the ____ with a U/A 16+ rating after requesting changes.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Full Coverage 2026-12-23 - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/full-coverage/2026-12-23/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "LANKA",
+      "clue": "A four-wicket spell gives India a winning start against Sri ____",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 23: India Beat Sri Lanka By Five Wickets, Vaibhav Makes History, FC Goa Stun Mohun Bagan - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "ROME",
+      "clue": "The ____ club was among the title winners highlighted in the sports bulletin.",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 23: India Beat Sri Lanka By Five Wickets, Vaibhav Makes History, FC Goa Stun Mohun Bagan - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "KISAN",
+      "clue": "The Bharatiya ____ Union urged the Centre to release the agreement so the public could read the terms.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Today News Headlines for School Assembly, December 23, 2026: India defeats Sri Lanka in first T20I by 5 wickets",
+        "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-23-2026-11016340/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SITAARE",
+      "clue": "Aamir Khan's ____ Zameen Par gets a date in Japan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Full Coverage 2026-12-23 - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/full-coverage/2026-12-23/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GOALS"
+        },
+        {
+          "word": "5D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "6D",
+          "guess": "ROME"
+        },
+        {
+          "word": "8A",
+          "guess": "SITAARE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SADIA"
+        },
+        {
+          "word": "4A",
+          "guess": "FILM"
+        },
+        {
+          "word": "8A",
+          "guess": "SITAARE"
+        },
+        {
+          "word": "5D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "3A",
+          "guess": "GOALS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "KISAN"
+        },
+        {
+          "word": "3A",
+          "guess": "GOALS"
+        },
+        {
+          "word": "5D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "8A",
+          "guess": "SITAARE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

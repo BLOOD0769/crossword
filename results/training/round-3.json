@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#SAMUK#V#",
+    "###O###A#",
+    "#SINGH#J#",
+    "#R#S###P#",
+    "#I#T###A#",
+    "###E#B#Y#",
+    "#UKRAINE#",
+    "#####L#E#",
+    "MARVEL###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SAMUK",
+      "clue": "Release plans for ____ may put it close to a rival action film",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Monster’ eyes Bakrid 2027 release; Salman Khan and Nayanthara actioner pushed by two months, may arrive before Akshay Kumar's 'Samuk' - Reports",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-eyes-bakrid-2027-release-salman-khan-and-nayanthara-actioner-pushed-by-two-months-may-arrive-before-akshay-kumars-samuk-reports/articleshow/137034557.cms",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MONSTER",
+      "clue": "Salman Khan's ____ is tipped for a Bakrid release",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Monster’ eyes Bakrid 2027 release; Salman Khan and Nayanthara actioner pushed by two months, may arrive before Akshay Kumar's 'Samuk' - Reports",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-eyes-bakrid-2027-release-salman-khan-and-nayanthara-actioner-pushed-by-two-months-may-arrive-before-akshay-kumars-samuk-reports/articleshow/137034557.cms",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "VAJPAYEE",
+      "clue": "The observance honours former prime minister Atal Bihari ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Current Affairs Today, 25 December 2026: Important National and International News Updates - The Times of India",
+        "url": "https://www.educationtimes.com/learning/current-affairs-today-25-december-2026-important-national-and-international-news-updates/articleshow/137037672.cms",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SINGH",
+      "clue": "Arshdeep ____ reached 67 powerplay wickets.",
+      "topic": "sports",
+      "source": {
+        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-y-463019.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SRI",
+      "clue": "Ishan Kishan steers India home against ____ Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-y-463019.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "BILL",
+      "clue": "A standing committee will examine the ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Current Affairs Today, 25 December 2026: Important National and International News Updates - The Times of India",
+        "url": "https://www.educationtimes.com/learning/current-affairs-today-25-december-2026-important-national-and-international-news-updates/articleshow/137037672.cms",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "UKRAINE",
+      "clue": "A Christmas truce is partly holding between Russia and ____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Current Affairs Today, 25 December 2026: Important National and International News Updates - The Times of India",
+        "url": "https://www.educationtimes.com/learning/current-affairs-today-25-december-2026-important-national-and-international-news-updates/articleshow/137037672.cms",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MARVEL",
+      "clue": "It was compared with ____'s Doomsday opening.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King vs Avengers Doomsday: SRK's Rs 99 cr global haul trails MCU's Day 1 India box office - Entertainment News | The Financial Express",
+        "url": "https://www.financialexpress.com/life/entertainment-king-vs-avengers-doomsday-srks-rs-99-cr-global-haul-trails-mcus-day-1-india-box-office-4419199/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "4D",
+          "guess": "SRI"
+        },
+        {
+          "word": "2D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "1A",
+          "guess": "SAMUK"
+        },
+        {
+          "word": "6A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAMUK"
+        },
+        {
+          "word": "2D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "7A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "6A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "4D",
+          "guess": "SRI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VAJPAYEE"
+        },
+        {
+          "word": "6A",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "5D",
+          "guess": "BILL"
+        },
+        {
+          "word": "2D",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "1A",
+          "guess": "SAMUK"
+        },
+        {
+          "word": "4D",
+          "guess": "SRI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

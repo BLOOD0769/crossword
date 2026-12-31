@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-27",
+  "grid": [
+    "SEQUEL###",
+    "E########",
+    "RELEASE##",
+    "I####O##J",
+    "E#W##U##A",
+    "S#O##T##M",
+    "#DRISHYAM",
+    "##L#####U",
+    "MODI#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SEQUEL",
+      "clue": "Avengers ____ crosses one billion dollars worldwide",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Avengers: Doomsday’ crosses $1 billion mark over Christmas weekend",
+        "url": "https://ew.com/avengers-doomsday-crosses-usd1-billion-mark-over-christmas-weekend-12422024",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SERIES",
+      "clue": "Richa also made an unbeaten 26 from ten balls in the ____ opener.",
+      "topic": "sports",
+      "source": {
+        "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "RELEASE",
+      "clue": "Monster could share a ____ window with Samuk",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s ‘Monster’ to clash with Akshay Kumar’s ‘Samuk’ at the box office in May 2027? | - The Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-monster-to-clash-with-akshay-kumars-samuk-at-the-box-office-in-may-2027/articleshow/137074932.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "SOUTH",
+      "clue": "Shafali guides India to a five-wicket win over ____ Africa",
+      "topic": "sports",
+      "source": {
+        "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "JAMMU",
+      "clue": "Officials issue a red weather alert for ____ and Kashmir",
+      "topic": "current_affairs",
+      "source": {
+        "title": "School Assembly News Headlines Today, December 27, 2026: National, International & Sports News - Careerindia",
+        "url": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-27-2026-national-international-sports-news-070749.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "WORLD",
+      "clue": "Tilak Varma targets a spot in India's ____ Cup squad",
+      "topic": "sports",
+      "source": {
+        "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "DRISHYAM",
+      "clue": "Bollywood Hungama listed the Shah Rukh Khan release alongside Ramayana, ____ and Eetha.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan starrer King becomes 13th film of 2026 to enter Rs. 100 crore club; joins Ramayana, Dhurandhar: The Revenge, Drishyam and Eetha :Bollywood Box Office - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/shah-rukh-khan-starrer-king-becomes-13th-film-of-2026-to-enter-rs-100-crore-club-joins-ramayana-dhurandhar-the-revenge-drishyam-and-eetha/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Narendra ____ chaired the sixth edition in New Delhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "School Assembly News Headlines Today, December 27, 2026: National, International & Sports News - Careerindia",
+        "url": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-27-2026-national-international-sports-news-070749.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SERIES"
+        },
+        {
+          "word": "3D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "5D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "2A",
+          "guess": "RELEASE"
+        },
+        {
+          "word": "1A",
+          "guess": "SEQUEL"
+        },
+        {
+          "word": "4D",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SEQUEL"
+        },
+        {
+          "word": "2A",
+          "guess": "RELEASE"
+        },
+        {
+          "word": "6A",
+          "guess": "DRISHYAM"
+        },
+        {
+          "word": "3D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "5D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "1A",
+          "guess": "SEQUEL"
+        },
+        {
+          "word": "2A",
+          "guess": "RELEASE"
+        },
+        {
+          "word": "3D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "news_date": "2026-12-24",
+  "sources": {
+    "0": {
+      "title": "UPSC Headlines of the Day for 24 December, 2026 - Download PDF",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/24-12-2026/91622/",
+      "published_date": "2026-12-24"
+    },
+    "1": {
+      "title": "December 24 Sports Bulletin: Gill, Kohli Dominate ODI Rankings; Ronaldo Nears 1,000 Goals, Sunil Kumar Wins 10th National Gold - myKhel",
+      "url": "https://www.mykhel.com/more-sports/december-24-sports-bulletin-gill-kohli-dominate-odi-rankings-ronaldo-nears-1-000-goals-sunil-ku-462915.html",
+      "published_date": "2026-12-24"
+    },
+    "x10": {
+      "title": "3 superstars, one holiday crash: Shah Rukh Khan's King, Balakrishna's Dada, Mohanlal's Athimanoharam open to cold reception | Bollywood",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/3-superstars-one-holiday-crash-shah-rukh-khan-king-balakrishna-dada-mohanlal-athimanoharam-open-to-cold-reception-101798119714640-amp.html",
+      "published_date": "2026-12-24"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "1",
+      "headline": "Gill stays atop the men's ODI batting rankings",
+      "body": "Shubman Gill led the table, with Virat Kohli in second place. Rohit Sharma climbed to fourth after the rankings update."
+    },
+    {
+      "topic": "sports",
+      "source": "1",
+      "headline": "Ronaldo scores his 992nd goal in the Saudi Super Cup final",
+      "body": "His penalty helped Al Nassr beat Al Ahli 3-1. Ivan Toney had equalised from the spot before Ronaldo restored the lead."
+    },
+    {
+      "topic": "sports",
+      "source": "1",
+      "headline": "National wrestling gold goes to Sunil Kumar again",
+      "body": "The Greco-Roman wrestler won his tenth senior national title. The championships took place in Varanasi."
+    },
+    {
+      "topic": "entertainment",
+      "source": "x10",
+      "headline": "King leads three Christmas-weekend releases in Indian cinemas",
+      "body": "Siddharth Anand directed the Hindi film starring Shah Rukh Khan. The Christmas slate also included Telugu release Dada and a Malayalam release starring Mohanlal."
+    },
+    {
+      "topic": "entertainment",
+      "source": "x10",
+      "headline": "Mohanlal returns to cinemas in a Christmas-weekend release",
+      "body": "Tharun Moorthy directed the Malayalam film. Its release shared a date with Telugu film Dada."
+    },
+    {
+      "topic": "entertainment",
+      "source": "x10",
+      "headline": "The Telugu film Dada opens alongside two other star vehicles",
+      "body": "Gopichand Malineni directed Nandamuri Balakrishna in the Telugu film."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "A state flag bill clears the Karnataka Assembly",
+      "body": "The Karnataka measure raised the question of whether states can adopt flags of their own."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "India looks to satellite monitoring for fires",
+      "body": "The space agency ISRO was asked to build satellites that could monitor fires from orbit."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "The Upper House clears an anti-doping bill",
+      "body": "The legislation would strengthen the sports anti-doping regime. The Rajya Sabha vote was highlighted in the December 24 digest."
+    }
+  ]
+}

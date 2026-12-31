@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "RAJYA###G",
+    "E###SAUDI",
+    "L###S###L",
+    "E###E###L",
+    "A#KUMAR##",
+    "S###B##R#",
+    "E#TELUGU#",
+    "####Y##K#",
+    "#######H#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "RAJYA",
+      "clue": "The ____ Sabha vote was highlighted in the December 24 digest.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 24 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/24-12-2026/91622/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "RELEASE",
+      "clue": "Its ____ shared a date with Telugu film Dada.",
+      "topic": "entertainment",
+      "source": {
+        "title": "3 superstars, one holiday crash: Shah Rukh Khan's King, Balakrishna's Dada, Mohanlal's Athimanoharam open to cold reception | Bollywood",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/3-superstars-one-holiday-crash-shah-rukh-khan-king-balakrishna-dada-mohanlal-athimanoharam-open-to-cold-reception-101798119714640-amp.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ASSEMBLY",
+      "clue": "A state flag bill clears the Karnataka ____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 24 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/24-12-2026/91622/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GILL",
+      "clue": "Shubman ____ led the table, with Virat Kohli in second place.",
+      "topic": "sports",
+      "source": {
+        "title": "December 24 Sports Bulletin: Gill, Kohli Dominate ODI Rankings; Ronaldo Nears 1,000 Goals, Sunil Kumar Wins 10th National Gold - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-24-sports-bulletin-gill-kohli-dominate-odi-rankings-ronaldo-nears-1-000-goals-sunil-ku-462915.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "SAUDI",
+      "clue": "Ronaldo scores his 992nd goal in the ____ Super Cup final",
+      "topic": "sports",
+      "source": {
+        "title": "December 24 Sports Bulletin: Gill, Kohli Dominate ODI Rankings; Ronaldo Nears 1,000 Goals, Sunil Kumar Wins 10th National Gold - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-24-sports-bulletin-gill-kohli-dominate-odi-rankings-ronaldo-nears-1-000-goals-sunil-ku-462915.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "KUMAR",
+      "clue": "National wrestling gold goes to Sunil ____ again",
+      "topic": "sports",
+      "source": {
+        "title": "December 24 Sports Bulletin: Gill, Kohli Dominate ODI Rankings; Ronaldo Nears 1,000 Goals, Sunil Kumar Wins 10th National Gold - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-24-sports-bulletin-gill-kohli-dominate-odi-rankings-ronaldo-nears-1-000-goals-sunil-ku-462915.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "RUKH",
+      "clue": "Siddharth Anand directed the Hindi film starring Shah ____ Khan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "3 superstars, one holiday crash: Shah Rukh Khan's King, Balakrishna's Dada, Mohanlal's Athimanoharam open to cold reception | Bollywood",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/3-superstars-one-holiday-crash-shah-rukh-khan-king-balakrishna-dada-mohanlal-athimanoharam-open-to-cold-reception-101798119714640-amp.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "TELUGU",
+      "clue": "The ____ film Dada opens alongside two other star vehicles",
+      "topic": "entertainment",
+      "source": {
+        "title": "3 superstars, one holiday crash: Shah Rukh Khan's King, Balakrishna's Dada, Mohanlal's Athimanoharam open to cold reception | Bollywood",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/3-superstars-one-holiday-crash-shah-rukh-khan-king-balakrishna-dada-mohanlal-athimanoharam-open-to-cold-reception-101798119714640-amp.html",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "5A",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "2D",
+          "guess": "ASSEMBLY"
+        },
+        {
+          "word": "7A",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RELEASE"
+        },
+        {
+          "word": "6D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "2D",
+          "guess": "ASSEMBLY"
+        },
+        {
+          "word": "4A",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "5A",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAJYA"
+        },
+        {
+          "word": "2D",
+          "guess": "ASSEMBLY"
+        },
+        {
+          "word": "4A",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "5A",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "7A",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

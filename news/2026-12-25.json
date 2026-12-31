@@ -1,0 +1,81 @@
+{
+  "news_date": "2026-12-25",
+  "sources": {
+    "0": {
+      "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback - myKhel",
+      "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-y-463019.html",
+      "published_date": "2026-12-25"
+    },
+    "2": {
+      "title": "Current Affairs Today, 25 December 2026: Important National and International News Updates - The Times of India",
+      "url": "https://www.educationtimes.com/learning/current-affairs-today-25-december-2026-important-national-and-international-news-updates/articleshow/137037672.cms",
+      "published_date": "2026-12-25"
+    },
+    "3": {
+      "title": "‘Monster’ eyes Bakrid 2027 release; Salman Khan and Nayanthara actioner pushed by two months, may arrive before Akshay Kumar's 'Samuk' - Reports",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-eyes-bakrid-2027-release-salman-khan-and-nayanthara-actioner-pushed-by-two-months-may-arrive-before-akshay-kumars-samuk-reports/articleshow/137034557.cms",
+      "published_date": "2026-12-25"
+    },
+    "4": {
+      "title": "King vs Avengers Doomsday: SRK's Rs 99 cr global haul trails MCU's Day 1 India box office - Entertainment News | The Financial Express",
+      "url": "https://www.financialexpress.com/life/entertainment-king-vs-avengers-doomsday-srks-rs-99-cr-global-haul-trails-mcus-day-1-india-box-office-4419199/",
+      "published_date": "2026-12-25"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Ishan Kishan steers India home against Sri Lanka",
+      "body": "Kishan hit 82 off 54 deliveries in the second T20 international. Shivam Dube took two wickets as India defended its total."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Sachin Yadav returns to competition with a winning throw",
+      "body": "The javelin athlete threw 80.78 metres at the police athletics championships. The event in Lucknow marked his return from injury."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Arshdeep sets a T20 powerplay record",
+      "body": "Arshdeep Singh reached 67 powerplay wickets. That moved the bowler past the previous mark held by Tim Southee."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "Salman Khan's Monster is tipped for a Bakrid release",
+      "body": "Vamshi Paidipally is directing the picture, which pairs Salman with Nayanthara. Producer Dil Raju is backing the film."
+    },
+    {
+      "topic": "entertainment",
+      "source": "4",
+      "headline": "Opening-day earnings for King draw comparisons with Avengers",
+      "body": "The Shah Rukh Khan film took about 99 crore rupees worldwide on its first day. It was compared with Marvel's Doomsday opening."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "Release plans for Samuk may put it close to a rival action film",
+      "body": "Akshay Kumar's film was slated for May 28, 2027. A May window was also being discussed for Monster."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "2",
+      "headline": "A banking reform bill is sent to a parliamentary committee",
+      "body": "The proposal includes a 49 percent foreign investment provision. A standing committee will examine the bill."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "2",
+      "headline": "India marks Good Governance Day on Vajpayee's birthday",
+      "body": "The observance honours former prime minister Atal Bihari Vajpayee. The December report marked his 102nd birth anniversary."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "2",
+      "headline": "A Christmas truce is partly holding between Russia and Ukraine",
+      "body": "The report also noted a planned New Year pause. Russian and Ukrainian forces had agreed to more than one holiday truce."
+    }
+  ]
+}

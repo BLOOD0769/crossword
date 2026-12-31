@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####T#P##",
+    "####E#E##",
+    "####SINGH",
+    "#P##T#S##",
+    "FILM#CITY",
+    "#N####O##",
+    "CARLSEN##",
+    "#K#######",
+    "VAANAM###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TEST",
+      "clue": "England had won the opening ____.",
+      "topic": "sports",
+      "source": {
+        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PENSION",
+      "clue": "The Atal ____ Yojana passes ten crore enrolments",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 30 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/30-12-2026/91880/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "SINGH",
+      "clue": "The trade report matched Shah Rukh Khan's release against Ranveer ____'s film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK vs Ranveer Singh: How King’s opening box office week stacks up against Dhurandhar - Entertainment News | The Financial Express",
+        "url": "https://www.financialexpress.com/life/entertainment-srk-vs-ranveer-singh-how-kings-opening-box-office-week-stacks-up-against-dhurandhar-4421993/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "PINAKA",
+      "clue": "A prototype ____ rocket passes a defence test",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 30 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/30-12-2026/91880/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "FILM",
+      "clue": "The ____'s collections rose 18 percent from the previous day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office – 29 December: Tuesday collections rise to Rs. 44.63 crores; King leads, Irandu Vaanam jumps 15% while Eetha grows 18% :Bollywood Box Office - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-29-december-tuesday-collections-rise-to-rs-44-63-crores-king-leads-irandu-vaanam-jumps-15-while-eetha-grows-18/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "CITY",
+      "clue": "Everton manager David Moyes saw his side deny ____ the win.",
+      "topic": "sports",
+      "source": {
+        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CARLSEN",
+      "clue": "An Indian grandmaster beats Magnus ____ in the World Blitz",
+      "topic": "sports",
+      "source": {
+        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen - myKhel",
+        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "VAANAM",
+      "clue": "Irandu ____ draws the biggest ticket-buying crowd on Tuesday",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office – 29 December: Tuesday collections rise to Rs. 44.63 crores; King leads, Irandu Vaanam jumps 15% while Eetha grows 18% :Bollywood Box Office - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-29-december-tuesday-collections-rise-to-rs-44-63-crores-king-leads-irandu-vaanam-jumps-15-while-eetha-grows-18/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TEST"
+        },
+        {
+          "word": "6A",
+          "guess": "CITY"
+        },
+        {
+          "word": "7A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "2D",
+          "guess": "PENSION"
+        },
+        {
+          "word": "4D",
+          "guess": "PINAKA"
+        },
+        {
+          "word": "8A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "5A",
+          "guess": "FILM"
+        },
+        {
+          "word": "8A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "4D",
+          "guess": "PINAKA"
+        },
+        {
+          "word": "2D",
+          "guess": "PENSION"
+        },
+        {
+          "word": "7A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PENSION"
+        },
+        {
+          "word": "4D",
+          "guess": "PINAKA"
+        },
+        {
+          "word": "7A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "8A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

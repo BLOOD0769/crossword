@@ -1,0 +1,86 @@
+{
+  "news_date": "2026-12-27",
+  "sources": {
+    "0": {
+      "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History - myKhel",
+      "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html",
+      "published_date": "2026-12-27"
+    },
+    "1": {
+      "title": "Shah Rukh Khan starrer King becomes 13th film of 2026 to enter Rs. 100 crore club; joins Ramayana, Dhurandhar: The Revenge, Drishyam and Eetha :Bollywood Box Office - Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/shah-rukh-khan-starrer-king-becomes-13th-film-of-2026-to-enter-rs-100-crore-club-joins-ramayana-dhurandhar-the-revenge-drishyam-and-eetha/",
+      "published_date": "2026-12-27"
+    },
+    "2": {
+      "title": "Salman Khan’s ‘Monster’ to clash with Akshay Kumar’s ‘Samuk’ at the box office in May 2027? | - The Times of India",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-monster-to-clash-with-akshay-kumars-samuk-at-the-box-office-in-may-2027/articleshow/137074932.cms",
+      "published_date": "2026-12-27"
+    },
+    "3": {
+      "title": "‘Avengers: Doomsday’ crosses $1 billion mark over Christmas weekend",
+      "url": "https://ew.com/avengers-doomsday-crosses-usd1-billion-mark-over-christmas-weekend-12422024",
+      "published_date": "2026-12-27"
+    },
+    "4": {
+      "title": "School Assembly News Headlines Today, December 27, 2026: National, International & Sports News - Careerindia",
+      "url": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-27-2026-national-international-sports-news-070749.html",
+      "published_date": "2026-12-27"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Tilak Varma targets a spot in India's World Cup squad",
+      "body": "The batter discussed his ambition before the Sri Lanka match in Pune. The next men's ODI World Cup is scheduled for 2027."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Shafali guides India to a five-wicket win over South Africa",
+      "body": "Shafali Verma struck 61 without being dismissed. In the chase, Harmanpreet Kaur supplied 34 runs."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Wicketkeeper Richa Ghosh reaches 100 T20 internationals",
+      "body": "She was 23 at the time of the milestone. Richa also made an unbeaten 26 from ten balls in the series opener."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "Avengers sequel crosses one billion dollars worldwide",
+      "body": "Marvel reached the milestone with Doomsday over the Christmas weekend. Dune was third in the domestic weekend chart."
+    },
+    {
+      "topic": "entertainment",
+      "source": "2",
+      "headline": "Monster could share a release window with Samuk",
+      "body": "Salman Khan and Akshay Kumar may have competing releases in May 2027. Special attention was paid to dates around Bakri Eid."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "King joins the year's 100 crore films",
+      "body": "Bollywood Hungama listed the Shah Rukh Khan release alongside Ramayana, Drishyam and Eetha. It was the year's thirteenth film through that threshold."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "4",
+      "headline": "The Chandigarh civic election delivers a majority for an alliance",
+      "body": "The BJP and SAD together took 18 of 35 wards. The result was seen as significant ahead of elections in Punjab."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "4",
+      "headline": "Officials issue a red weather alert for Jammu and Kashmir",
+      "body": "Heavy rain and snow were expected in the region. Parts of Himachal Pradesh and Uttarakhand saw a lower-level orange alert."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "4",
+      "headline": "India's chief secretaries meet with the prime minister",
+      "body": "Narendra Modi chaired the sixth edition in New Delhi. The two-day meeting focused on cooperation between the Centre and the states."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "news_date": "2026-12-30",
+  "sources": {
+    "0": {
+      "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen - myKhel",
+      "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+      "published_date": "2026-12-30"
+    },
+    "1": {
+      "title": "UPSC Headlines of the Day for 30 December, 2026 - Download PDF",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/30-12-2026/91880/",
+      "published_date": "2026-12-30"
+    },
+    "2": {
+      "title": "All India Box Office – 29 December: Tuesday collections rise to Rs. 44.63 crores; King leads, Irandu Vaanam jumps 15% while Eetha grows 18% :Bollywood Box Office - Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-29-december-tuesday-collections-rise-to-rs-44-63-crores-king-leads-irandu-vaanam-jumps-15-while-eetha-grows-18/",
+      "published_date": "2026-12-30"
+    },
+    "3": {
+      "title": "SRK vs Ranveer Singh: How King’s opening box office week stacks up against Dhurandhar - Entertainment News | The Financial Express",
+      "url": "https://www.financialexpress.com/life/entertainment-srk-vs-ranveer-singh-how-kings-opening-box-office-week-stacks-up-against-dhurandhar-4421993/",
+      "published_date": "2026-12-30"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "South Africa beats England by 191 runs to level the Test series",
+      "body": "The win at Centurion left the three-match series at one apiece. England had won the opening Test."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "Everton holds Manchester City to a goalless draw",
+      "body": "The fixture took place at Hill Dickinson Stadium. Everton manager David Moyes saw his side deny City the win."
+    },
+    {
+      "topic": "sports",
+      "source": "0",
+      "headline": "An Indian grandmaster beats Magnus Carlsen in the World Blitz",
+      "body": "Praggnanandhaa produced the win on the opening day. The result was a highlight of the championship in Istanbul."
+    },
+    {
+      "topic": "entertainment",
+      "source": "2",
+      "headline": "Eetha picks up ticket revenue in Tuesday's box-office report",
+      "body": "The film's collections rose 18 percent from the previous day. Overall Indian theatrical takings reached 44.63 crore rupees."
+    },
+    {
+      "topic": "entertainment",
+      "source": "2",
+      "headline": "Irandu Vaanam draws the biggest ticket-buying crowd on Tuesday",
+      "body": "The Tamil release increased its box-office collections by 15 percent. The Hindi film King still led the market by revenue."
+    },
+    {
+      "topic": "entertainment",
+      "source": "3",
+      "headline": "The opening week of King is compared with Dhurandhar",
+      "body": "The trade report matched Shah Rukh Khan's release against Ranveer Singh's film. It also compared earnings with Doomsday over two weekdays."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "1",
+      "headline": "The Atal Pension Yojana passes ten crore enrolments",
+      "body": "The government savings programme was one of the day's policy headlines. Its gross enrolment count crossed the ten crore mark."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "1",
+      "headline": "A prototype Pinaka rocket passes a defence test",
+      "body": "India's DRDO successfully tested the advanced variant. The programme was highlighted among the day's defence developments."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "1",
+      "headline": "Tamil Nadu declares a drought across the state after weak monsoon rains",
+      "body": "The state government linked the declaration to a rainfall deficit. The drought designation covered the entire state."
+    }
+  ]
+}

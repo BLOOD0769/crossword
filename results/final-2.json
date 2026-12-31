@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "###BOARD#",
+    "#V#####U#",
+    "#E##S##B#",
+    "#H##MOHAN",
+    "HINDI##I#",
+    "#C##T####",
+    "#L#KHAN##",
+    "#E#######",
+    "ISTANBUL#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "BOARD",
+      "clue": "A tobacco ____ amendment is introduced in the Lok Sabha",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 29 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/29-12-2026/91811/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DUBAI",
+      "clue": "The organisers honoured Cristiano Ronaldo in ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 29: Pranav Wins World Rapid Title, Ronaldo Honoured in Dubai, Steve Smith Retirement Rumours Gather Pace - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-29-pranav-wins-world-rapid-title-ronaldo-honoured-steve-smith-retirement-rumours-463303.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "VEHICLES",
+      "clue": "A proposed Motor ____ bill sets out points for repeat offenders",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 29 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/29-12-2026/91811/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SMITH",
+      "clue": "Speculation grows about Steve ____'s Test future",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 29: Pranav Wins World Rapid Title, Ronaldo Honoured in Dubai, Steve Smith Retirement Rumours Gather Pace - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-29-pranav-wins-world-rapid-title-ronaldo-honoured-steve-smith-retirement-rumours-463303.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "MOHAN",
+      "clue": "Chief minister ____ Majhi called the discussion productive.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 29 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/29-12-2026/91811/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HINDI",
+      "clue": "The ____ release earned 14.80 crore rupees in India that day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office – 28 December: Monday collections stand at Rs. 43.35 crores; King leads with Rs. 14.80 crores :Bollywood Box Office - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-28-december-monday-collections-stand-at-rs-43-35-crores-king-leads-with-rs-14-80-crores/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "KHAN",
+      "clue": "A King cinematographer discusses Aryan ____'s cameo",
+      "topic": "entertainment",
+      "source": {
+        "title": "Is Shah Rukh Khan’s ‘King 2’ on the cards? Cinematographer breaks silence on Aryan Khan's cameo",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/is-shah-rukh-khans-king-2-on-the-cards-cinematographer-breaks-silence-on-aryan-khans-cameo/articleshow/137129696.cms",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ISTANBUL",
+      "clue": "Pranav wins the world rapid chess title in ____",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 29: Pranav Wins World Rapid Title, Ronaldo Honoured in Dubai, Steve Smith Retirement Rumours Gather Pace - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-29-pranav-wins-world-rapid-title-ronaldo-honoured-steve-smith-retirement-rumours-463303.html",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "8A",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "1A",
+          "guess": "BOARD"
+        },
+        {
+          "word": "3D",
+          "guess": "VEHICLES"
+        },
+        {
+          "word": "7A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HINDI"
+        },
+        {
+          "word": "7A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "VEHICLES"
+        },
+        {
+          "word": "8A",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "1A",
+          "guess": "BOARD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOARD"
+        },
+        {
+          "word": "3D",
+          "guess": "VEHICLES"
+        },
+        {
+          "word": "5A",
+          "guess": "MOHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

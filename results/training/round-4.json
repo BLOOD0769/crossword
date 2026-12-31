@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "LOKSABHA#",
+    "###H###S#",
+    "##BAVUMA#",
+    "###H#####",
+    "##IRANDU#",
+    "T##U##U##",
+    "E##K##N##",
+    "SABHA#E##",
+    "T########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "LOKSABHA",
+      "clue": "Private members bring a record number of bills to the ____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 26 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SHAHRUKH",
+      "clue": "____ Khan says a Durga Puja scene was removed from King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan breaks silence on 'King' Durga Puja scene controversy, confirms it has been removed: 'If any part of it has hurt anyone...'",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-breaks-silence-on-king-durga-puja-scene-controversy-confirms-it-has-been-removed-if-any-part-of-it-has-hurt-anyone-/articleshow/137066281.cms",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ASA",
+      "clue": "England loses batter ____ Tribe for the rest of the series",
+      "topic": "sports",
+      "source": {
+        "title": "Page 2 | Gulf Times",
+        "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/sport-20261226-1-1798233528.pdf?ts=1798233528#page=2",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BAVUMA",
+      "clue": "Captain Temba ____ hit 84 in Centurion.",
+      "topic": "sports",
+      "source": {
+        "title": "Cricket: Cricket-England bowl out South Africa for 247 to take charge | The Star",
+        "url": "https://www.thestar.com.my/sport/cricket/2026/12/26/cricket-south-africa-win-toss-at-start-of-second-test-against-england",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "IRANDU",
+      "clue": "A Tamil release titled ____ Vaanam also brought in more than two crore rupees.",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office – 25 December: Christmas delivers Rs. 92.27 crores; King leads with Rs. 44.07 crores, Avengers jumps 38% while Eetha doubles collections :Bollywood Box Office - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-25-december-christmas-delivers-rs-92-27-crores-king-leads-with-rs-44-07-crores-avengers-jumps-38-while-eetha-doubles-collections/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "DUNE",
+      "clue": "Receipts climb for ____ on Christmas Day",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office – 25 December: Christmas delivers Rs. 92.27 crores; King leads with Rs. 44.07 crores, Avengers jumps 38% while Eetha doubles collections :Bollywood Box Office - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-25-december-christmas-delivers-rs-92-27-crores-king-leads-with-rs-44-07-crores-avengers-jumps-38-while-eetha-doubles-collections/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "Kyle Jamieson took his 100th ____ wicket during the rain-hit day.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne Test - Gulf Times",
+        "url": "https://www.gulf-times.com/article/740925/sport/cricket/new-zealand-strike-early-as-australia-take-shelter-in-rain-hit-melbourne-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SABHA",
+      "clue": "Private members bring a record number of bills to the Lok ____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 26 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ASA"
+        },
+        {
+          "word": "4A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1A",
+          "guess": "LOKSABHA"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAHRUKH"
+        },
+        {
+          "word": "8A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SHAHRUKH"
+        },
+        {
+          "word": "5A",
+          "guess": "IRANDU"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1A",
+          "guess": "LOKSABHA"
+        },
+        {
+          "word": "3D",
+          "guess": "ASA"
+        },
+        {
+          "word": "8A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LOKSABHA"
+        },
+        {
+          "word": "8A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAHRUKH"
+        },
+        {
+          "word": "3D",
+          "guess": "ASA"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

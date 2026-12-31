@@ -1,0 +1,99 @@
+{
+  "offsets": {
+    "sports_fan": -0.2292,
+    "entertainment_fan": -0.2328,
+    "current_affairs_fan": -0.2024
+  },
+  "solve_rates": {
+    "current_affairs_fan/body_named/other": {
+      "correct": 0,
+      "attempts": 3,
+      "estimate": 0.2937
+    },
+    "current_affairs_fan/body_named/own": {
+      "correct": 3,
+      "attempts": 3,
+      "estimate": 0.9563
+    },
+    "current_affairs_fan/body_only/other": {
+      "correct": 0,
+      "attempts": 10,
+      "estimate": 0.0767
+    },
+    "current_affairs_fan/body_only/own": {
+      "correct": 3,
+      "attempts": 3,
+      "estimate": 0.9563
+    },
+    "current_affairs_fan/headline/other": {
+      "correct": 16,
+      "attempts": 16,
+      "estimate": 0.9881
+    },
+    "current_affairs_fan/headline/own": {
+      "correct": 5,
+      "attempts": 5,
+      "estimate": 0.975
+    },
+    "entertainment_fan/body_named/other": {
+      "correct": 0,
+      "attempts": 4,
+      "estimate": 0.2611
+    },
+    "entertainment_fan/body_named/own": {
+      "correct": 2,
+      "attempts": 2,
+      "estimate": 0.95
+    },
+    "entertainment_fan/body_only/other": {
+      "correct": 0,
+      "attempts": 8,
+      "estimate": 0.0885
+    },
+    "entertainment_fan/body_only/own": {
+      "correct": 5,
+      "attempts": 5,
+      "estimate": 0.965
+    },
+    "entertainment_fan/headline/other": {
+      "correct": 13,
+      "attempts": 13,
+      "estimate": 0.9861
+    },
+    "entertainment_fan/headline/own": {
+      "correct": 8,
+      "attempts": 8,
+      "estimate": 0.9808
+    },
+    "sports_fan/body_named/other": {
+      "correct": 0,
+      "attempts": 5,
+      "estimate": 0.235
+    },
+    "sports_fan/body_named/own": {
+      "correct": 1,
+      "attempts": 1,
+      "estimate": 0.9417
+    },
+    "sports_fan/body_only/other": {
+      "correct": 0,
+      "attempts": 7,
+      "estimate": 0.0958
+    },
+    "sports_fan/body_only/own": {
+      "correct": 5,
+      "attempts": 5,
+      "estimate": 0.965
+    },
+    "sports_fan/headline/other": {
+      "correct": 13,
+      "attempts": 13,
+      "estimate": 0.9861
+    },
+    "sports_fan/headline/own": {
+      "correct": 8,
+      "attempts": 8,
+      "estimate": 0.9808
+    }
+  }
+}

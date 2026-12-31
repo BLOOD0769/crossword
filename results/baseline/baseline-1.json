@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "####P#D##",
+    "PEDRO#I#A",
+    "##O#N#R#S",
+    "#CONGRESS",
+    "##M#A#C#A",
+    "##S#L#T#M",
+    "OLD###O##",
+    "##A#WORLD",
+    "##Y######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PONGAL",
+      "clue": "Tamil Nadu faces calls to cancel ____ amid drought",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 28 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/28-12-2026/91735/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "DIRECTOR",
+      "clue": "The ____ reacted as the film passed 165 crore rupees in India.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Unshakable’: Siddharth Anand lauds Shah Rukh Khan as King storms past Rs 165 crore amid ‘paid negativity’ claims",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/unshakable-siddharth-anand-lauds-shah-rukh-khan-as-king-storms-past-rs-165-crore-amid-paid-negativity-claims/articleshow/137099832.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "PEDRO",
+      "clue": "João ____ hits a hat-trick on his return to the Chelsea lineup",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 28: India Complete Sri Lanka Sweep, Man United Beat Forest, João Pedro Hits Chelsea Hat-Trick - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-28-india-complete-sri-lanka-sweep-man-united-beat-forest-joao-pedro-hits-chelsea-463229.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "DOOMSDAY",
+      "clue": "Hollywood competition already included Dune and ____.",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK vs Hollywood Box Office: King's ₹300 cr haul to clash with Jumanji 3 in year-end race - Entertainment News | The Financial Express",
+        "url": "https://www.financialexpress.com/life/entertainment-shah-rukh-khan-vs-hollywood-box-office-kings-rs-300-cr-haul-to-clash-with-jumanji-3-in-year-end-race-4420744/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ASSAM",
+      "clue": "The research looked at 25 villages in eastern ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 28 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/28-12-2026/91735/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "CONGRESS",
+      "clue": "____ asked for lieutenant governor nominees to be withdrawn.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UPSC Headlines of the Day for 28 December, 2026 - Download PDF",
+        "url": "https://www.nextias.com/ca/headlines-of-the-day/28-12-2026/91735/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "OLD",
+      "clue": "Manchester United won 2-0 at ____ Trafford.",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 28: India Complete Sri Lanka Sweep, Man United Beat Forest, João Pedro Hits Chelsea Hat-Trick - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-28-india-complete-sri-lanka-sweep-man-united-beat-forest-joao-pedro-hits-chelsea-463229.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "WORLD",
+      "clue": "Carlsen shares the lead at the ____ Rapid Chess Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Bulletin Dec 28: India Complete Sri Lanka Sweep, Man United Beat Forest, João Pedro Hits Chelsea Hat-Trick - myKhel",
+        "url": "https://www.mykhel.com/news/sports-bulletin-dec-28-india-complete-sri-lanka-sweep-man-united-beat-forest-joao-pedro-hits-chelsea-463229.html",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "7A",
+          "guess": "OLD"
+        },
+        {
+          "word": "8A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "1D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "4D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "3A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "1D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "8A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "6A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "5D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "3A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "8A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

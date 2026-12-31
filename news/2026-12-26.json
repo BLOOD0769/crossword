@@ -1,0 +1,91 @@
+{
+  "news_date": "2026-12-26",
+  "sources": {
+    "0": {
+      "title": "UPSC Headlines of the Day for 26 December, 2026 - Download PDF",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680",
+      "published_date": "2026-12-26"
+    },
+    "1": {
+      "title": "Shah Rukh Khan breaks silence on 'King' Durga Puja scene controversy, confirms it has been removed: 'If any part of it has hurt anyone...'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-breaks-silence-on-king-durga-puja-scene-controversy-confirms-it-has-been-removed-if-any-part-of-it-has-hurt-anyone-/articleshow/137066281.cms",
+      "published_date": "2026-12-26"
+    },
+    "2": {
+      "title": "All India Box Office – 25 December: Christmas delivers Rs. 92.27 crores; King leads with Rs. 44.07 crores, Avengers jumps 38% while Eetha doubles collections :Bollywood Box Office - Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-25-december-christmas-delivers-rs-92-27-crores-king-leads-with-rs-44-07-crores-avengers-jumps-38-while-eetha-doubles-collections/",
+      "published_date": "2026-12-26"
+    },
+    "x5": {
+      "title": "Cricket: Cricket-England bowl out South Africa for 247 to take charge | The Star",
+      "url": "https://www.thestar.com.my/sport/cricket/2026/12/26/cricket-south-africa-win-toss-at-start-of-second-test-against-england",
+      "published_date": "2026-12-26"
+    },
+    "x6": {
+      "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne Test - Gulf Times",
+      "url": "https://www.gulf-times.com/article/740925/sport/cricket/new-zealand-strike-early-as-australia-take-shelter-in-rain-hit-melbourne-test",
+      "published_date": "2026-12-26"
+    },
+    "x134": {
+      "title": "Page 2 | Gulf Times",
+      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/sport-20261226-1-1798233528.pdf?ts=1798233528#page=2",
+      "published_date": "2026-12-26"
+    }
+  },
+  "articles": [
+    {
+      "topic": "sports",
+      "source": "x5",
+      "headline": "England bowls South Africa out for 247 on the opening day",
+      "body": "Captain Temba Bavuma hit 84 in Centurion. Dan Lawrence took three wickets after tea to cut short the recovery."
+    },
+    {
+      "topic": "sports",
+      "source": "x6",
+      "headline": "Rain halts play in the Boxing Day Test at Melbourne",
+      "body": "Kyle Jamieson took his 100th Test wicket during the rain-hit day. Captain Tom Latham won the toss in his 100th Test and sent Australia in."
+    },
+    {
+      "topic": "sports",
+      "source": "x134",
+      "headline": "England loses batter Asa Tribe for the rest of the series",
+      "body": "Tribe underwent eye surgery after missing training. The second Test against the Proteas was due to start at Centurion."
+    },
+    {
+      "topic": "entertainment",
+      "source": "1",
+      "headline": "Shah Rukh Khan says a Durga Puja scene was removed from King",
+      "body": "The actor addressed the controversy after the film's theatrical release. The scene had drawn complaints over its depiction of the festival."
+    },
+    {
+      "topic": "entertainment",
+      "source": "2",
+      "headline": "Christmas Day sends India's theatrical box office above 90 crore rupees",
+      "body": "Doomsday improved on the previous day's earnings. King stayed at the top of the nationwide market."
+    },
+    {
+      "topic": "entertainment",
+      "source": "2",
+      "headline": "Receipts climb for Dune on Christmas Day",
+      "body": "The science-fiction sequel took about 2.41 crore rupees in India. A Tamil release titled Irandu Vaanam also brought in more than two crore rupees."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "Private members bring a record number of bills to the Lok Sabha",
+      "body": "The lower house recorded 154 private members' bills. The volume was highlighted in the day's parliamentary news."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "India's defence researchers test a new underwater vehicle",
+      "body": "The autonomous vehicle was developed by DRDO. Its trial was reported in the December 26 news digest."
+    },
+    {
+      "topic": "current_affairs",
+      "source": "0",
+      "headline": "Odisha considers a uniform civil code",
+      "body": "The possible changes concern divorce, inheritance and regulation of live-in relationships. Odisha had been identified as a state that could bring forward the code."
+    }
+  ]
+}
